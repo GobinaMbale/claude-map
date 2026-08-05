@@ -30,6 +30,20 @@ interactif (zoom, vue MCD, recherche, contenu complet au clic).</sub>
 Thème clair/sombre. Éléments reconnus : `skills/*/SKILL.md`, `commands/**/*.md`,
 `agents/*.md`, `rules/*.md`, `CLAUDE.md`, `settings*.json` (hooks & permissions).
 
+### Vue MCD (style Merise)
+
+Le graphe relationnel peut aussi s'afficher en **MCD** : chaque élément devient une
+**entité** (en-tête coloré + attributs) et chaque lien une **association** portant son
+**verbe** (« référence », « utilise ») et ses **cardinalités** (`0,n` / `0,1`) calculées
+sur les liens réels. Disponible en thème sombre **et** clair :
+
+| Thème sombre | Thème clair |
+|:---:|:---:|
+| ![Vue MCD — thème sombre](docs/preview-mcd.png) | ![Vue MCD — thème clair](docs/preview-mcd-light.png) |
+
+<sub>Captures sur un projet de démonstration. Le rapport est interactif : bascule
+Réseau ↔ MCD, zoom, déplacement, infobulle, et contenu complet au clic.</sub>
+
 ---
 
 ## Prérequis
