@@ -7,6 +7,14 @@ recherche et filtres, fiches lisibles par tout profil.
 > Mono-fichier · **zéro dépendance** · **zéro appel réseau** · **zéro télémétrie** ·
 > sortie **déterministe** · fonctionne sur *tout* projet possédant un `.claude/`.
 
+## Aperçu
+
+![Aperçu d'un rapport claude-map (thème sombre) : KPIs, histogramme, graphe relationnel et fiches](docs/preview.png)
+
+<sub>Rapport généré sur un projet de démonstration — vue « Réseau » du graphe
+relationnel, histogramme par catégorie et début des fiches. Le rapport réel est
+interactif (zoom, vue MCD, recherche, contenu complet au clic).</sub>
+
 ---
 
 ## Ce que produit l'outil
