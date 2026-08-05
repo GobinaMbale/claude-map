@@ -1,0 +1,36 @@
+{
+  "name": "claude-map",
+  "version": "0.1.0",
+  "description": "Carte HTML autoportante d'un dossier .claude/ : arbre, histogramme, graphe relationnel, filtres. Zéro dépendance, zéro réseau.",
+  "type": "module",
+  "bin": {
+    "claude-map": "bin/claude-map.mjs"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "prepublishOnly": "node build.mjs",
+    "dev": "node src/claude-map.mjs . --open",
+    "start": "node bin/claude-map.mjs . --open",
+    "map": "node bin/claude-map.mjs ."
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "documentation",
+    "visualization",
+    "skills",
+    "agents",
+    "commands"
+  ],
+  "license": "MIT",
+  "dependencies": {}
+}

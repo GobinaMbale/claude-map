@@ -1,0 +1,37 @@
+{
+  "name": "claude-map-vscode",
+  "displayName": "Claude Map",
+  "description": "Cartographie le dossier .claude/ du workspace en une page HTML (arbre, histogramme, graphe relationnel Réseau/MCD, fiches détaillées). Zéro dépendance, zéro réseau.",
+  "version": "0.1.0",
+  "publisher": "gobinadaniel",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Visualization",
+    "Other"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "documentation",
+    "visualization"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onCommand:claudeMap.generate"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "claudeMap.generate",
+        "title": "Générer la carte",
+        "category": "Claude Map"
+      }
+    ]
+  },
+  "scripts": {
+    "package": "npx --yes @vscode/vsce package"
+  }
+}

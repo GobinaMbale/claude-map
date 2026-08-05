@@ -1,0 +1,43 @@
+# ci/github-reusable.yml — workflow réutilisable GitHub Actions.
+# Génère la carte du .claude/ à chaque exécution et la publie en artefact
+# (schéma « CI-only » : les développeurs n'installent rien).
+#
+# Prérequis : le dépôt consommateur a vendorisé l'outil dans
+#   .claude/tools/claude-map.mjs   (voir install.sh)
+#
+# Utilisation depuis un autre workflow :
+#   jobs:
+#     claude-map:
+#       uses: <owner>/<repo>/.github/workflows/claude-map.yml@main
+#
+# (Copiez ce fichier sous .github/workflows/claude-map.yml dans le dépôt consommateur.)
+
+name: claude-map
+
+on:
+  workflow_call:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".claude/**"
+      - "CLAUDE.md"
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Générer la carte .claude
+        run: node .claude/tools/claude-map.mjs . -o claude-map.report.html
+
+      - name: Publier le rapport en artefact
+        uses: actions/upload-artifact@v4
+        with:
+          name: claude-map
+          path: claude-map.report.html
+          if-no-files-found: error

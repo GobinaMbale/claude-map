@@ -1,0 +1,15 @@
+{
+  "name": "claude-map",
+  "version": "0.1.0",
+  "description": "Carte HTML autoportante d'un dossier .claude/ : arbre, histogramme, graphe relationnel (Réseau/MCD), fiches détaillées. Zéro dépendance, zéro réseau.",
+  "author": {
+    "name": "GobinaDaniel"
+  },
+  "keywords": [
+    "claude-code",
+    "documentation",
+    "visualization",
+    ".claude"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,36 @@
+# ci/gitlab-include.yml — job GitLab CI à inclure.
+# Génère la carte du .claude/ et la publie en artefact (+ GitLab Pages optionnel).
+#
+# Prérequis : l'outil est vendorisé dans .claude/tools/claude-map.mjs (voir install.sh).
+#
+# Utilisation dans le .gitlab-ci.yml du dépôt consommateur :
+#   include:
+#     - local: ci/gitlab-include.yml        # ou remote: '<url-brute>'
+
+claude-map:
+  stage: build
+  image: node:20-alpine
+  rules:
+    - changes:
+        - ".claude/**/*"
+        - "CLAUDE.md"
+    - if: '$CI_PIPELINE_SOURCE == "web"'   # déclenchement manuel
+  script:
+    - node .claude/tools/claude-map.mjs . -o claude-map.report.html
+  artifacts:
+    paths:
+      - claude-map.report.html
+    expire_in: 30 days
+
+# --- Variante GitLab Pages (décommenter pour publier sur les Pages internes) ---
+# pages:
+#   stage: deploy
+#   image: node:20-alpine
+#   script:
+#     - mkdir -p public
+#     - node .claude/tools/claude-map.mjs . -o public/index.html
+#   artifacts:
+#     paths:
+#       - public
+#   rules:
+#     - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'

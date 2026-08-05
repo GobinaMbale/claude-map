@@ -1,0 +1,13 @@
+{
+  "name": "claude-map",
+  "owner": {
+    "name": "GobinaDaniel"
+  },
+  "plugins": [
+    {
+      "name": "claude-map",
+      "source": ".",
+      "description": "Carte HTML autoportante d'un dossier .claude/ : arbre, histogramme, graphe relationnel (Réseau/MCD), fiches détaillées. Zéro dépendance, zéro réseau."
+    }
+  ]
+}
