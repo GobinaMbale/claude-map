@@ -5,6 +5,11 @@
   "version": "0.1.0",
   "publisher": "gobinadaniel",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GobinaMbale/claude-map.git",
+    "directory": "vscode-extension"
+  },
   "engines": {
     "vscode": "^1.75.0"
   },

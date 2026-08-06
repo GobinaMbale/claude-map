@@ -32,5 +32,13 @@
     "commands"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GobinaMbale/claude-map.git"
+  },
+  "homepage": "https://github.com/GobinaMbale/claude-map#readme",
+  "bugs": {
+    "url": "https://github.com/GobinaMbale/claude-map/issues"
+  },
   "dependencies": {}
 }
