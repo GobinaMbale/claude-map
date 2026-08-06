@@ -2,5 +2,7 @@ node_modules/
 # Rapports générés (artefacts régénérables)
 claude-map.report.html
 *.report.html
+# Paquet d'extension VS Code (artefact de build régénérable)
+*.vsix
 # bin/claude-map.mjs est VOLONTAIREMENT versionné : c'est le fichier autonome
 # distribué (régénéré par `npm run build`). Ne pas l'ignorer.
